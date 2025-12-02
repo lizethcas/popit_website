@@ -1,0 +1,127 @@
+@import "./styles.css";
+
+.header {
+    background-image: url("../images/background.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+}
+.header_nav{
+    backdrop-filter: blur(12px); 
+}
+.menu__item--logo a{
+   padding: 0 2%;
+   position: fixed;
+}
+
+.header .fa-solid {
+    display: none;
+}
+
+.menu__items{
+    display: flex;
+    gap: 1rem;
+    margin: 0 5%;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    gap: 1rem;
+    
+}
+
+.menu__item {
+    flex: 0 1 auto;
+    padding: 2% 0;
+    text-align: center;
+}
+
+.menu__item--logo {
+    text-align: start;
+    flex: 1 0 auto;
+    font-weight: bold;
+}
+
+.menu__item a {
+    text-decoration: none;
+    color: black;
+}
+
+.menu__item a:hover {
+    color: white;
+}
+
+
+.header_description {
+    color: white;
+    margin: 10% 10%;
+    width: 36%;
+}
+
+.header_description__button {
+    color: black;
+    padding: 2% 8%;
+    background-color: var(--secondary-color);
+    border: none;
+    margin: 2% 0;
+}
+
+.header_description__title {
+    font-size: 8rem;
+    font-weight: 900;
+}
+
+.menu__items.active{
+    display: block;
+}
+
+@media screen and (max-width: 436px) {
+   
+    .menu__items{
+        flex-direction: column;
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100%;
+        background-color: white;
+        padding: 0;
+        backdrop-filter: blur(12px);
+        
+    }
+   
+    .menu__items a{
+      padding: 0;
+        
+        
+    }
+
+    .header .fa-solid {
+        cursor: pointer;
+        display: block;
+        position: fixed;
+        top: 0;
+        right: 0;
+        padding: 2%;
+        font-size: 1.3rem;
+        
+    }
+
+    .header_description__title {
+        font-size: 4rem;
+    }
+
+    .header_description {
+        width: 58%;
+        margin-top: 35%;
+    }
+
+}

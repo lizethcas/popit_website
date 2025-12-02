@@ -1,0 +1,123 @@
+@import "./styles.css";
+
+
+.main .continer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+
+    padding: 10% 0;
+
+}
+
+.main .continer h2 {
+    margin: 2% 0;
+
+}
+
+.container_products {
+    background-color: var(--secondary-color);
+}
+
+
+
+p.container__description__text {
+    width: 58%;
+}
+
+.container_products__items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 2rem;
+    width: 100%;
+}
+
+.container_products__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5%;
+    width: 100%;
+    max-width: 250px;
+}
+
+
+.container_products__item img {
+    width: 100%;
+    max-width: 200px;
+}
+
+.container_products__item button {
+    background-color: var(--primary-color);
+    color: black;
+    padding: 2% 8%;
+    border: none;
+}
+
+
+/* rules */
+
+/* Estilos para la sección de reglas */
+.container_rules {
+    color: black;
+    background-image: url("../images/bg-grid.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    padding: 5% 10%;
+    gap: 5%;
+}
+
+.rules_content {
+    
+    flex: 1;
+    text-align: left;
+}
+
+.rules_content h2 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.rules_content p {
+   
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.rules_image {
+    width: 30%;
+}
+
+.rules_image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .container_rules {
+        flex-direction: column;
+        text-align: center;
+        padding: 0;
+    }
+    .container_rules p {
+        padding: 4%;
+        text-align: center;
+    }
+
+    .rules_content {
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    .rules_content,
+    .rules_image {
+        width: 100%;
+    }
+}
